@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://resilient-clafoutis-03ef23.netlify.app/sitemap.xml

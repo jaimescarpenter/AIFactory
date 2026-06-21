@@ -1,0 +1,12 @@
+{
+  "name": "ai-post-factory-landing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "check": "node --check netlify/functions/netlify-form-to-notion.js && node --check lib/parse-netlify-form.js && node --check lib/openai-classifier.js && node --check lib/notion.js && node --check script.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
